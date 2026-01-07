@@ -16,7 +16,7 @@ connectDB();
 
 // Middleware
 const corsOptions = {
-    origin: ["http://localhost:3000","http://localhost:3000/", "http://localhost:5500"],
+    origin: ["https://samraattrader.com","https://samraattrader.com/", "https://www.samraattrader.com"],
     credentials: true,
     methods: ['GET', 'HEAD', 'PUT', 'PATCH', 'POST', 'DELETE'],
     allowedHeaders: ['Content-Type'],
